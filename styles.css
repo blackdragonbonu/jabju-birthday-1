@@ -1,0 +1,196 @@
+:root {
+  --sky: #dff4ff;
+  --cloud: #f8fcff;
+  --dino: #72c686;
+  --plane: #4f86ff;
+  --ink: #233142;
+  --card: rgba(255, 255, 255, 0.92);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+  color: var(--ink);
+  background: linear-gradient(160deg, var(--sky), #fef5d8);
+}
+
+.clouds {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.3;
+  background-image:
+    radial-gradient(circle at 15% 20%, var(--cloud) 0 9%, transparent 10%),
+    radial-gradient(circle at 80% 18%, var(--cloud) 0 7%, transparent 8%),
+    radial-gradient(circle at 30% 75%, var(--cloud) 0 8%, transparent 9%),
+    radial-gradient(circle at 70% 65%, var(--cloud) 0 10%, transparent 11%);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid rgba(35, 49, 66, 0.12);
+}
+
+.nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.3rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  background: var(--plane);
+  color: white;
+}
+
+.hero-page,
+.content-page {
+  padding: 2rem 1rem 3rem;
+}
+
+.hero-card,
+.content-card {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 2px solid rgba(35, 49, 66, 0.08);
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(35, 49, 66, 0.12);
+}
+
+.eyebrow {
+  display: inline-block;
+  background: #ffe68f;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+h1,
+h2 {
+  font-family: "Baloo 2", cursive;
+  margin: 0.4rem 0 0.7rem;
+}
+
+h1 span {
+  color: var(--plane);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  max-width: 62ch;
+}
+
+.hero-image-wrap img {
+  width: 100%;
+  border-radius: 16px;
+  border: 3px solid rgba(79, 134, 255, 0.15);
+  margin-top: 0.8rem;
+}
+
+.image-note,
+.hint {
+  font-size: 0.92rem;
+  opacity: 0.8;
+}
+
+.cta,
+button {
+  display: inline-block;
+  margin-top: 0.9rem;
+  background: var(--dino);
+  color: #173321;
+  font-weight: 700;
+  border-radius: 999px;
+  text-decoration: none;
+  padding: 0.65rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.location-bg {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.gifting-bg {
+  border-top: 6px solid #ffe68f;
+}
+
+.rsvp-bg {
+  border-top: 6px solid #bdd9ff;
+}
+
+.rsvp-form {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 420px;
+}
+
+.rsvp-form input {
+  border: 1px solid #b6c0d0;
+  border-radius: 10px;
+  padding: 0.6rem;
+  font-size: 1rem;
+}
+
+.status {
+  min-height: 1.3rem;
+  font-weight: 700;
+}
+
+.rsvp-list {
+  padding-left: 1.1rem;
+}
+
+.rsvp-list li {
+  margin-bottom: 0.35rem;
+}
+
+@media (max-width: 640px) {
+  .hero-card,
+  .content-card {
+    padding: 1.1rem;
+  }
+
+  .brand {
+    font-size: 1.12rem;
+  }
+}

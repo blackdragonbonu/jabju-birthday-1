@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RSVP | Isabel Turns One</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="clouds" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="index.html">🦕✈️ Isabel Turns One</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="location.html">Location</a>
+          <a href="gifting.html">Gifting</a>
+          <a class="active" href="rsvp.html">RSVP</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="content-page">
+      <section class="content-card rsvp-bg">
+        <h1>RSVP</h1>
+        <p>Please share your name and phone number so we can plan for cake and seats.</p>
+
+        <form id="rsvp-form" class="rsvp-form">
+          <label for="guest-name">Name</label>
+          <input id="guest-name" name="name" required maxlength="80" />
+
+          <label for="guest-phone">Phone Number</label>
+          <input id="guest-phone" name="phone" required maxlength="30" />
+
+          <button type="submit">Submit RSVP</button>
+        </form>
+
+        <p id="rsvp-status" class="status" role="status" aria-live="polite"></p>
+
+        <h2>Saved RSVPs (this browser)</h2>
+        <p class="hint">Data is stored in this browser's local storage.</p>
+        <ul id="rsvp-list" class="rsvp-list"></ul>
+      </section>
+    </main>
+  </body>
+</html>
